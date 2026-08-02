@@ -1,0 +1,19 @@
+{
+  "name": "긁긁 그림",
+  "short_name": "긁긁그림",
+  "description": "검정을 손가락으로 긁으면 무지개가 드러나는 유아용 스크래치 아트",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#101018",
+  "theme_color": "#14141b",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
